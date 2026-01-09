@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Haron Mohamad</title>
+  </head>
+  <body>
+    <!-- Toggle Light/Dark -->
+    <div class="light-control">
+      <input type="checkbox" id="toggle" class="light-input" />
+      <label for="toggle" class="rigths-label"></label>
+    </div>
+
+    <!-- Profile Card -->
+    <div class="container">
+      <article class="card">
+        <div class="top"></div>
+        <div class="middle">
+          <img src="./photo-haron.jpg" alt="Haron Mohamad" class="pic" />
+          <h1 class="title">Haron Mohamad</h1>
+          <h2 class="profession">Software Engineer</h2>
+        </div>
+        <div class="bottom">
+          <div class="column">
+            <img src="./facebook.png" alt="icon" class="icon" />
+            <p class="username">HARON HARON</p>
+          </div>
+          <div class="column">
+            <img src="./twitter.png" alt="icon" class="icon" />
+            <p class="username">@haronmohamad</p>
+          </div>
+          <div class="column">
+            <img src="./instagram.png" alt="icon" class="icon" />
+            <p class="username">h__r__o__n__0</p>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- JS لتفعيل Dark Mode -->
+    <script>
+      const toggle = document.querySelector(".light-input");
+      const body = document.body;
+
+      toggle.addEventListener("change", () => {
+        body.classList.toggle("dark");
+      });
+    </script>
+  </body>
+</html>
